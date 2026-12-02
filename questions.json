@@ -1,0 +1,4367 @@
+[
+  {
+    "id": "PIO001",
+    "q": "Daily carbs % of calories?",
+    "options": [
+      "10-15%",
+      "70-80%",
+      "20-30%",
+      "45-65%"
+    ],
+    "answer": 3,
+    "explanation": "Carbs 45-65%, ~300g/day.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO002",
+    "q": "Small intestine length?",
+    "options": [
+      "~2 m",
+      "~1 m",
+      "~10 m",
+      "~6 m"
+    ],
+    "answer": 3,
+    "explanation": "~6 m, ~200 m2.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO003",
+    "q": "Plicae amplification?",
+    "options": [
+      "3-fold",
+      "10-fold",
+      "20-fold",
+      "2-fold"
+    ],
+    "answer": 0,
+    "explanation": "Plicae x3.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO004",
+    "q": "Villi amplification?",
+    "options": [
+      "20-fold",
+      "5-fold",
+      "3-fold",
+      "10-fold"
+    ],
+    "answer": 3,
+    "explanation": "Villi x10.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO005",
+    "q": "Microvilli amplification?",
+    "options": [
+      "10-fold",
+      "3-fold",
+      "20-fold",
+      "2-fold"
+    ],
+    "answer": 2,
+    "explanation": "Microvilli x20, 1000-3000/enterocyte.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO006",
+    "q": "Central lacteal in?",
+    "options": [
+      "Villus",
+      "Pit",
+      "Crypt",
+      "Lobule"
+    ],
+    "answer": 0,
+    "explanation": "Villus: lacteal+arteriole+capillary+venule.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO007",
+    "q": "Saliva pH?",
+    "options": [
+      "4.0-5.5",
+      "0.9-2.0",
+      "6.0-7.0",
+      "7.5-8.5"
+    ],
+    "answer": 2,
+    "explanation": "Saliva 6.0-7.0.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO008",
+    "q": "Gastric pH?",
+    "options": [
+      "6.0-7.0",
+      "6.7",
+      "7.5-8.5",
+      "0.9-2.0"
+    ],
+    "answer": 3,
+    "explanation": "Gastric 0.9-2.0.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO009",
+    "q": "Pancreatic/biliary pH?",
+    "options": [
+      "6.0-7.0",
+      "7.5-8.5",
+      "4.0",
+      "0.9-2.0"
+    ],
+    "answer": 1,
+    "explanation": "Pancreatic/biliary 7.5-8.5, HCO3- 110-150 mEq/L.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO010",
+    "q": "Amylose linkage?",
+    "options": [
+      "alpha-1,6",
+      "alpha-1,1",
+      "beta-1,4",
+      "alpha-1,4 unbranched"
+    ],
+    "answer": 3,
+    "explanation": "Amylose unbranched alpha-1,4.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO011",
+    "q": "Amylopectin branch every?",
+    "options": [
+      "100 residues",
+      "24-30 residues",
+      "2 residues",
+      "5-9 residues"
+    ],
+    "answer": 1,
+    "explanation": "Amylopectin alpha-1,6 every 24-30.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO012",
+    "q": "Cellulose indigestible due to?",
+    "options": [
+      "alpha-1,4 bonds",
+      "No amylase",
+      "beta-1,4 bonds",
+      "alpha-1,6 bonds"
+    ],
+    "answer": 2,
+    "explanation": "Cellulose beta-1,4 human enzymes cannot cleave.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO013",
+    "q": "Sucrose = ?",
+    "options": [
+      "Glucose+Glucose",
+      "Fructose+Galactose",
+      "Glucose+Galactose",
+      "Glucose+Fructose"
+    ],
+    "answer": 3,
+    "explanation": "Sucrose: glucose+fructose.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO014",
+    "q": "Lactose = ?",
+    "options": [
+      "Glucose+Fructose",
+      "Galactose+Fructose",
+      "Glucose+Glucose",
+      "Galactose+Glucose"
+    ],
+    "answer": 3,
+    "explanation": "Lactose: galactose+glucose.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO015",
+    "q": "Salivary amylase optimum pH?",
+    "options": [
+      "6.7",
+      "1.5",
+      "4.0",
+      "8.0"
+    ],
+    "answer": 0,
+    "explanation": "Ptyalin pH 6.7.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO016",
+    "q": "Salivary amylase digests in mouth?",
+    "options": [
+      "0%",
+      "~5% starch",
+      "~50%",
+      "~90%"
+    ],
+    "answer": 1,
+    "explanation": "~5% in mouth.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO017",
+    "q": "Salivary amylase inactivated at?",
+    "options": [
+      "pH <4.0",
+      "pH >8.0",
+      "pH <2.0",
+      "pH <6.0"
+    ],
+    "answer": 0,
+    "explanation": "Inactivated pH <4.0.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO018",
+    "q": "Pancreatic amylase products?",
+    "options": [
+      "Maltose+Maltotriose+alpha-limit dextrins",
+      "Fructose only",
+      "Lactose",
+      "Glucose only"
+    ],
+    "answer": 0,
+    "explanation": "Pancreatic amylase -> those 3.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO019",
+    "q": "Alpha-limit dextrins have?",
+    "options": [
+      "beta-1,4",
+      "Galactose only",
+      "Fructose only",
+      "alpha-1,6, 5-9 glucose"
+    ],
+    "answer": 3,
+    "explanation": "Alpha-limit dextrins: alpha-1,6, 5-9 units.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO020",
+    "q": "Lactase product?",
+    "options": [
+      "Trehalose",
+      "Glucose+Fructose",
+      "Glucose+Galactose",
+      "Maltose"
+    ],
+    "answer": 2,
+    "explanation": "Lactase: lactose -> glucose+galactose.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO021",
+    "q": "Only enzyme for alpha-1,6?",
+    "options": [
+      "Isomaltase",
+      "Trehalase",
+      "Maltase",
+      "Lactase"
+    ],
+    "answer": 0,
+    "explanation": "Isomaltase ONLY alpha-1,6.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO022",
+    "q": "Sucrase product?",
+    "options": [
+      "Glucose+Fructose",
+      "Maltose",
+      "Glucose+Galactose",
+      "Glucose"
+    ],
+    "answer": 0,
+    "explanation": "Sucrase: sucrose -> glucose+fructose.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO023",
+    "q": "Trehalase product?",
+    "options": [
+      "Glucose",
+      "Fructose",
+      "Galactose",
+      "Maltose"
+    ],
+    "answer": 0,
+    "explanation": "Trehalase: trehalose 1,1-bond -> glucose.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO024",
+    "q": "SGLT1 stoichiometry?",
+    "options": [
+      "2 Na+:1 glucose",
+      "3:1",
+      "1:2",
+      "1:1"
+    ],
+    "answer": 0,
+    "explanation": "SGLT1 2 Na+ per 1 glucose/galactose.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO025",
+    "q": "SGLT1 type?",
+    "options": [
+      "Facilitated only",
+      "Secondary active symport",
+      "Simple diffusion",
+      "Primary active"
+    ],
+    "answer": 1,
+    "explanation": "SGLT1 secondary active, Na+ gradient from Na+/K+-ATPase.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO026",
+    "q": "GLUT5 transports?",
+    "options": [
+      "Amino acids",
+      "Glucose Na-dependent",
+      "Galactose Na-dependent",
+      "Fructose Na-independent"
+    ],
+    "answer": 3,
+    "explanation": "GLUT5 apical, Na-independent fructose.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO027",
+    "q": "GLUT2 location?",
+    "options": [
+      "Apical",
+      "Basolateral",
+      "Lumen",
+      "Nucleus"
+    ],
+    "answer": 1,
+    "explanation": "GLUT2 basolateral high-capacity low-affinity.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO028",
+    "q": "Glucose % of monosaccharides?",
+    "options": [
+      "~50%",
+      "100%",
+      "~10%",
+      "~80%"
+    ],
+    "answer": 3,
+    "explanation": "Glucose ~80%, galactose ~10%, fructose ~10%.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO029",
+    "q": "Lactose intolerance due to?",
+    "options": [
+      "Maltase deficiency",
+      "Sucrase deficiency",
+      "Lactase deficiency",
+      "Amylase deficiency"
+    ],
+    "answer": 2,
+    "explanation": "Lactase deficiency -> osmotic diarrhoea + fermentation.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO030",
+    "q": "Pancreatic amylase secreted in?",
+    "options": [
+      "Only fasting",
+      "No amount",
+      "Tiny amount",
+      "Large excess"
+    ],
+    "answer": 3,
+    "explanation": "Pancreatic amylase in large excess.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO031",
+    "q": "Maltase-Glucoamylase cleaves?",
+    "options": [
+      "1,1-bond",
+      "alpha-1,6 only",
+      "Terminal alpha-1,4 of maltose/maltotriose",
+      "beta-1,4"
+    ],
+    "answer": 2,
+    "explanation": "Maltase-Glucoamylase: terminal alpha-1,4.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO032",
+    "q": "Brush border enzymes are?",
+    "options": [
+      "Pancreatic only",
+      "Gastric only",
+      "Integral membrane oligosaccharidases",
+      "Luminal only"
+    ],
+    "answer": 2,
+    "explanation": "Brush-border integral enzymes do final cleavage.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO033",
+    "q": "Salivary amylase cannot cleave?",
+    "options": [
+      "All alpha-1,4",
+      "Terminal alpha-1,4 / alpha-1,6 / near branch",
+      "Fructose bonds",
+      "All beta bonds"
+    ],
+    "answer": 1,
+    "explanation": "Cannot cleave terminal alpha-1,4, alpha-1,6, near branch.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO034",
+    "q": "Dietary polysaccharides ~?",
+    "options": [
+      "50-60%",
+      "30-40%",
+      "90%",
+      "5-10%"
+    ],
+    "answer": 0,
+    "explanation": "Polysaccharides ~50-60%.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO035",
+    "q": "Dietary disaccharides ~?",
+    "options": [
+      "50-60%",
+      "30-40%",
+      "5-10%",
+      "90%"
+    ],
+    "answer": 1,
+    "explanation": "Disaccharides ~30-40%.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO036",
+    "q": "Monosaccharides in diet ~?",
+    "options": [
+      "30-40%",
+      "90%",
+      "50-60%",
+      "5-10%"
+    ],
+    "answer": 3,
+    "explanation": "Monosaccharides ~5-10%.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO037",
+    "q": "Glycogen is?",
+    "options": [
+      "Plant unbranched",
+      "Cellulose",
+      "Animal highly branched alpha-1,4 + alpha-1,6",
+      "Disaccharide"
+    ],
+    "answer": 2,
+    "explanation": "Glycogen highly branched animal starch.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO038",
+    "q": "Starch is?",
+    "options": [
+      "Animal glycogen",
+      "Plant amylose + amylopectin",
+      "Cellulose",
+      "Lactose"
+    ],
+    "answer": 1,
+    "explanation": "Plant starch = amylose+amylopectin.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO039",
+    "q": "Secretin triggered by?",
+    "options": [
+      "Fat only",
+      "Alkaline chyme",
+      "Acidic chyme in duodenum",
+      "Protein only"
+    ],
+    "answer": 2,
+    "explanation": "Acidic chyme -> secretin -> pancreatic secretion.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO040",
+    "q": "Lactase is rate-limiting in?",
+    "options": [
+      "Carbohydrate digestion",
+      "Bile formation",
+      "Protein digestion",
+      "Lipid digestion"
+    ],
+    "answer": 0,
+    "explanation": "Lactase rate-limiting in carb digestion.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO041",
+    "q": "Fructose absorption vs glucose?",
+    "options": [
+      "Higher",
+      "Lower",
+      "Equal",
+      "Zero"
+    ],
+    "answer": 1,
+    "explanation": "Fructose via GLUT5 slower than SGLT1 glucose.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO042",
+    "q": "Na+/K+-ATPase for SGLT1?",
+    "options": [
+      "Lumen",
+      "Mitochondria",
+      "Apical",
+      "Basolateral"
+    ],
+    "answer": 3,
+    "explanation": "Basolateral Na+/K+-ATPase maintains Na+ gradient.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO043",
+    "q": "SGLT1 can transport?",
+    "options": [
+      "Fructose only",
+      "Glucose + Galactose",
+      "Lipids",
+      "Amino acids"
+    ],
+    "answer": 1,
+    "explanation": "SGLT1: glucose or galactose.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO044",
+    "q": "GLUT2 exports to?",
+    "options": [
+      "Lumen",
+      "Portal venous capillaries",
+      "Lymph",
+      "Bile"
+    ],
+    "answer": 1,
+    "explanation": "GLUT2 -> interstitial -> portal capillaries -> liver.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO045",
+    "q": "H2 breath test in lactose intolerance?",
+    "options": [
+      "No fermentation",
+      "Fermentation by colonic bacteria",
+      "High glucose",
+      "Low lactose"
+    ],
+    "answer": 1,
+    "explanation": "Undigested lactose fermented -> H2 breath test.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO046",
+    "q": "Bloating after milkshake = ?",
+    "options": [
+      "Lactose intolerance",
+      "Hartnup",
+      "Coeliac",
+      "Sucrase deficiency"
+    ],
+    "answer": 0,
+    "explanation": "Milkshake -> lactose intolerance.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO047",
+    "q": "Sucrase-Isomaltase is?",
+    "options": [
+      "Pancreatic only",
+      "Gastric only",
+      "Single function",
+      "Bifunctional enzyme"
+    ],
+    "answer": 3,
+    "explanation": "Sucrase-Isomaltase bifunctional.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO048",
+    "q": "Trehalose found in?",
+    "options": [
+      "Milk",
+      "Mushrooms + algae",
+      "Meat",
+      "Honey only"
+    ],
+    "answer": 1,
+    "explanation": "Trehalose in mushrooms/algae.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO049",
+    "q": "Maltotriose is?",
+    "options": [
+      "Monosaccharide",
+      "Disaccharide",
+      "Branched dextrin",
+      "Trisaccharide 3 glucose"
+    ],
+    "answer": 3,
+    "explanation": "Maltotriose 3 glucose.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO050",
+    "q": "Maltose is?",
+    "options": [
+      "2 glucose alpha-1,4",
+      "Glucose+fructose",
+      "Glucose+galactose",
+      "2 fructose"
+    ],
+    "answer": 0,
+    "explanation": "Maltose 2 glucose alpha-1,4.",
+    "topic": "Carbohydrate Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO051",
+    "q": "Total protein input to GI lumen?",
+    "options": [
+      "120-160 g",
+      "20-30 g",
+      "300 g",
+      "50 g"
+    ],
+    "answer": 0,
+    "explanation": "120-160g: 70-100 dietary + 50-60 endogenous.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO052",
+    "q": "Endogenous protein?",
+    "options": [
+      "10 g",
+      "50-60 g",
+      "100 g",
+      "200 g"
+    ],
+    "answer": 1,
+    "explanation": "Endogenous enzymes/mucins/shed enterocytes 50-60g.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO053",
+    "q": "Faecal protein excretion?",
+    "options": [
+      "<10 g/day",
+      "30 g/day",
+      "100 g/day",
+      "50 g/day"
+    ],
+    "answer": 0,
+    "explanation": "<10g/day.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO054",
+    "q": "H+/K+-ATPase gradient?",
+    "options": [
+      "10-fold",
+      "1-million-fold",
+      "100-fold",
+      "1000-fold"
+    ],
+    "answer": 1,
+    "explanation": "H+ against 1-million-fold.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO055",
+    "q": "Alkaline tide due to?",
+    "options": [
+      "HCO3- basolateral exit",
+      "Secretin",
+      "HCl lumen",
+      "Pepsin"
+    ],
+    "answer": 0,
+    "explanation": "HCO3- via Cl-/HCO3- exchanger -> alkaline tide.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO056",
+    "q": "Pepsinogen activation pH?",
+    "options": [
+      "<3.5",
+      "<1.0",
+      ">7.0",
+      "<6.7"
+    ],
+    "answer": 0,
+    "explanation": "pH <3.5 autoactivation, 44-aa peptide.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO057",
+    "q": "Pepsin specificity?",
+    "options": [
+      "Basic only",
+      "Aromatic + Leucine",
+      "Acidic only",
+      "Proline"
+    ],
+    "answer": 1,
+    "explanation": "Pepsin: Phe/Tyr/Trp + Leu.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO058",
+    "q": "Pepsin % digestion?",
+    "options": [
+      "10-20%",
+      "80-90%",
+      "50%",
+      "0%"
+    ],
+    "answer": 0,
+    "explanation": "Pepsin 10-20% -> proteoses/peptones.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO059",
+    "q": "Enterokinase cleaves?",
+    "options": [
+      "Phe-Tyr",
+      "Arg-Lys",
+      "Lys6-Ile7 of trypsinogen",
+      "Ser-Thr"
+    ],
+    "answer": 2,
+    "explanation": "Enterokinase Lys6-Ile7 -> trypsin.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO060",
+    "q": "Enterokinase location?",
+    "options": [
+      "Stomach",
+      "Colon",
+      "Liver",
+      "Duodenal/jejunal brush border"
+    ],
+    "answer": 3,
+    "explanation": "Enterokinase on brush border.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO061",
+    "q": "Trypsin specificity?",
+    "options": [
+      "Aliphatic",
+      "Acidic",
+      "Arg, Lys (basic)",
+      "Aromatic"
+    ],
+    "answer": 2,
+    "explanation": "Trypsin basic aa.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO062",
+    "q": "Chymotrypsin specificity?",
+    "options": [
+      "Acidic",
+      "Aliphatic",
+      "Basic",
+      "Aromatic"
+    ],
+    "answer": 3,
+    "explanation": "Chymotrypsin aromatic.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO063",
+    "q": "Elastase specificity?",
+    "options": [
+      "Aliphatic",
+      "Basic",
+      "Acidic",
+      "Aromatic"
+    ],
+    "answer": 0,
+    "explanation": "Elastase aliphatic.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO064",
+    "q": "Carboxypeptidase A cleaves?",
+    "options": [
+      "Internal",
+      "Basic only",
+      "N-terminal",
+      "C-terminal aromatic/aliphatic"
+    ],
+    "answer": 3,
+    "explanation": "Carboxypeptidase A: C-terminal.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO065",
+    "q": "Carboxypeptidase B cleaves?",
+    "options": [
+      "Aromatic",
+      "N-terminal",
+      "C-terminal basic Arg/Lys",
+      "Aliphatic"
+    ],
+    "answer": 2,
+    "explanation": "Carboxypeptidase B: basic.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO066",
+    "q": "PepT1 gene?",
+    "options": [
+      "SLC15A1",
+      "SLC5A1",
+      "SLC3A1",
+      "SLC6A19"
+    ],
+    "answer": 0,
+    "explanation": "PepT1 SLC15A1 di/tripeptides H+ gradient.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO067",
+    "q": "Hartnup gene?",
+    "options": [
+      "SLC3A1",
+      "SLC5A1",
+      "SLC6A19",
+      "SLC15A1"
+    ],
+    "answer": 2,
+    "explanation": "Hartnup SLC6A19 System B0 neutral aa.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO068",
+    "q": "Hartnup leads to deficiency of?",
+    "options": [
+      "Iron",
+      "Vit C",
+      "Niacin / Vit B3 (tryptophan)",
+      "Vit D"
+    ],
+    "answer": 2,
+    "explanation": "Tryptophan -> niacin deficiency, pellagra-like 3Ds.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO069",
+    "q": "Cystinuria system?",
+    "options": [
+      "L",
+      "X-AG",
+      "b0,+",
+      "B0"
+    ],
+    "answer": 2,
+    "explanation": "Cystinuria b0,+ SLC3A1/SLC7A9.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO070",
+    "q": "COAL = ?",
+    "options": [
+      "None",
+      "Cystine, Ornithine, Arg, Lys",
+      "Calcium only",
+      "Cysteine only"
+    ],
+    "answer": 1,
+    "explanation": "COAL: Cystine, Ornithine, Arginine, Lysine.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO071",
+    "q": "Cystine stones shape?",
+    "options": [
+      "Needle",
+      "Square",
+      "Hexagonal",
+      "Round"
+    ],
+    "answer": 2,
+    "explanation": "Hexagonal cystine stones in acidic urine.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO072",
+    "q": "Celiac HLA?",
+    "options": [
+      "HLA-A2",
+      "HLA-DQ2/DQ8",
+      "HLA-DR4",
+      "HLA-B27"
+    ],
+    "answer": 1,
+    "explanation": "Celiac DQ2/DQ8, tTG deamidates gliadin.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO073",
+    "q": "Celiac antibody?",
+    "options": [
+      "IgA anti-tTG",
+      "RF",
+      "IgG anti-DNA",
+      "ANA"
+    ],
+    "answer": 0,
+    "explanation": "IgA anti-tTG + biopsy.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO074",
+    "q": "Celiac histology?",
+    "options": [
+      "No change",
+      "Hyperplasia only",
+      "Normal villi",
+      "Villous atrophy + crypt hyperplasia"
+    ],
+    "answer": 3,
+    "explanation": "Blunting/atrophy, crypt hyperplasia, lymphocytosis.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO075",
+    "q": "Why Hartnup not severe malnutrition?",
+    "options": [
+      "PepT1 intact for peptides",
+      "Lipase intact",
+      "SGLT1 intact",
+      "Bile intact"
+    ],
+    "answer": 0,
+    "explanation": "PepT1 transports peptides, cytosolic peptidases -> aa.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO076",
+    "q": "Pancreatic insufficiency malnutrition because?",
+    "options": [
+      "No bile",
+      "No proteases -> no peptides/aa",
+      "No lactase",
+      "No acid"
+    ],
+    "answer": 1,
+    "explanation": "EPI: no trypsin etc -> polymers cannot be transported.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO077",
+    "q": "Chief cells secrete?",
+    "options": [
+      "Pepsinogen",
+      "Mucin only",
+      "Secretin",
+      "HCl"
+    ],
+    "answer": 0,
+    "explanation": "Chief: pepsinogen I and II.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO078",
+    "q": "Parietal cells secrete?",
+    "options": [
+      "Pepsinogen",
+      "HCl",
+      "Mucin",
+      "Trypsin"
+    ],
+    "answer": 1,
+    "explanation": "Parietal: HCl via H+/K+-ATPase.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO079",
+    "q": "Pepsinogen autoactivation cleaves?",
+    "options": [
+      "No peptide",
+      "100-aa",
+      "10-aa",
+      "44-aa N-terminal peptide"
+    ],
+    "answer": 3,
+    "explanation": "44-aa activation peptide.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO080",
+    "q": "Zymogens prevent?",
+    "options": [
+      "Acid damage",
+      "Auto-digestion of pancreas",
+      "Bile damage",
+      "Infection"
+    ],
+    "answer": 1,
+    "explanation": "Zymogens inactive -> prevent auto-digestion.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO081",
+    "q": "Trypsin activates?",
+    "options": [
+      "Lactase",
+      "Other zymogens (cascade)",
+      "Lipase",
+      "Pepsinogen"
+    ],
+    "answer": 1,
+    "explanation": "Trypsin activates chymotrypsinogen, proelastase, etc.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO082",
+    "q": "Endopeptidase = ?",
+    "options": [
+      "C-terminal only",
+      "N-terminal only",
+      "Disaccharide",
+      "Cleaves internal bonds"
+    ],
+    "answer": 3,
+    "explanation": "Endo: internal. Exo: terminal.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO083",
+    "q": "Exopeptidase = ?",
+    "options": [
+      "Disaccharide",
+      "Cleaves terminal bonds",
+      "Lipid",
+      "Internal only"
+    ],
+    "answer": 1,
+    "explanation": "Exo: terminal.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO084",
+    "q": "Amino acid System L is?",
+    "options": [
+      "Na-independent basolateral",
+      "H+ dependent",
+      "None",
+      "Na-dependent apical"
+    ],
+    "answer": 0,
+    "explanation": "System L basolateral Na-independent.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO085",
+    "q": "Dipeptide absorption in Hartnup?",
+    "options": [
+      "Reduced 50%",
+      "Absent",
+      "Normal",
+      "Increased"
+    ],
+    "answer": 2,
+    "explanation": "Dipeptide via PepT1 normal in Hartnup.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO086",
+    "q": "Pellagra 3Ds are?",
+    "options": [
+      "Dermatitis, Diarrhoea, Dementia",
+      "Fever, Pain, Rash",
+      "Anaemia, Jaundice, Pain",
+      "None"
+    ],
+    "answer": 0,
+    "explanation": "Pellagra: dermatitis, diarrhoea, dementia.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO087",
+    "q": "Celiac trigger protein?",
+    "options": [
+      "Casein",
+      "Lactose",
+      "Fructose",
+      "Gluten / gliadin"
+    ],
+    "answer": 3,
+    "explanation": "Gluten gliadin triggers celiac.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO088",
+    "q": "Celiac mainly affects?",
+    "options": [
+      "Duodenum + Jejunum",
+      "Colon",
+      "Stomach",
+      "Liver"
+    ],
+    "answer": 0,
+    "explanation": "Duodenum/jejunum villous atrophy.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO089",
+    "q": "Protein digestion begins in?",
+    "options": [
+      "Stomach",
+      "Colon",
+      "Mouth",
+      "Liver"
+    ],
+    "answer": 0,
+    "explanation": "Stomach: HCl + pepsin.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO090",
+    "q": "Gastric pH for pepsin?",
+    "options": [
+      "4.0-5.5",
+      "1.5-2.5",
+      "7.5-8.5",
+      "6.0-7.0"
+    ],
+    "answer": 1,
+    "explanation": "Gastric pH 1.5-2.5 denatures protein.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO091",
+    "q": "CCK + Secretin drive?",
+    "options": [
+      "Pancreatic enzyme secretion",
+      "Gastric acid",
+      "Bile synthesis",
+      "Liver growth"
+    ],
+    "answer": 0,
+    "explanation": "Acidic chyme -> CCK + Secretin -> pancreatic secretion.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO092",
+    "q": "Amino acids to portal blood via?",
+    "options": [
+      "Lymph",
+      "Basolateral carriers to portal vein",
+      "Lacteals",
+      "Bile"
+    ],
+    "answer": 1,
+    "explanation": "Aa -> basolateral -> portal blood.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO093",
+    "q": "System X-AG transports?",
+    "options": [
+      "Basic aa",
+      "Neutral aa",
+      "Acidic aa (Glu, Asp)",
+      "Peptides"
+    ],
+    "answer": 2,
+    "explanation": "X-AG acidic aa.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO094",
+    "q": "System y+L transports?",
+    "options": [
+      "Peptides",
+      "Glucose",
+      "Basic + neutral aa",
+      "Acidic only"
+    ],
+    "answer": 2,
+    "explanation": "y+L basolateral.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO095",
+    "q": "Nitrogen balance requires?",
+    "options": [
+      "Complete proteolysis + absorption",
+      "No absorption",
+      "Bile only",
+      "Fat absorption"
+    ],
+    "answer": 0,
+    "explanation": "Nitrogen balance needs complete breakdown.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO096",
+    "q": "Autocatalysis of pepsin means?",
+    "options": [
+      "Bile only",
+      "Acid only",
+      "Trypsin only",
+      "Pepsin cleaves remaining pepsinogen"
+    ],
+    "answer": 3,
+    "explanation": "Pepsin -> autocatalysis.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO097",
+    "q": "Large polypeptides from pepsin are?",
+    "options": [
+      "Bile salts",
+      "Proteoses, peptones",
+      "Glucose",
+      "Fatty acids"
+    ],
+    "answer": 1,
+    "explanation": "Pepsin -> proteoses, peptones, large polypeptides.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO098",
+    "q": "Glutamate deamination in liver releases?",
+    "options": [
+      "Bile",
+      "Fat",
+      "Ammonia",
+      "Glucose"
+    ],
+    "answer": 2,
+    "explanation": "Glutamate dehydrogenase -> NH3 + alpha-ketoglutarate.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO099",
+    "q": "Carbonic anhydrase in parietal cell makes?",
+    "options": [
+      "H+ + HCO3-",
+      "Trypsin",
+      "Pepsin",
+      "Mucin"
+    ],
+    "answer": 0,
+    "explanation": "CA generates H+ + HCO3-.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO100",
+    "q": "Pepsinogen I and II differ in?",
+    "options": [
+      "No difference",
+      "pH only",
+      "Function identical",
+      "Source / location"
+    ],
+    "answer": 3,
+    "explanation": "Pepsinogen I/II from chief cells, both activated by acid.",
+    "topic": "Protein Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO101",
+    "q": "Daily lipid intake?",
+    "options": [
+      "60-100 g/day",
+      "10 g/day",
+      "300 g/day",
+      "200 g/day"
+    ],
+    "answer": 0,
+    "explanation": "Lipids 60-100g/day, TG ~90%.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO102",
+    "q": "Triglycerides % dietary lipids?",
+    "options": [
+      "~5%",
+      "~10%",
+      "~50%",
+      "~90%"
+    ],
+    "answer": 3,
+    "explanation": "TG ~90%.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO103",
+    "q": "Phospholipids % dietary lipids?",
+    "options": [
+      "~5%",
+      "~50%",
+      "~20%",
+      "~90%"
+    ],
+    "answer": 0,
+    "explanation": "Phospholipids ~5%, cholesterol esters ~5%.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO104",
+    "q": "Lingual lipase secreted by?",
+    "options": [
+      "Parietal cells",
+      "Chief cells",
+      "Acinar cells",
+      "Ebner's glands"
+    ],
+    "answer": 3,
+    "explanation": "Lingual lipase: Ebner's glands dorsal tongue.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO105",
+    "q": "Gastric lipase optimum pH?",
+    "options": [
+      "7.5-8.5",
+      "6.7",
+      "4.0-5.5",
+      "1.5-2.0"
+    ],
+    "answer": 2,
+    "explanation": "Gastric lipase acid-stable pH 4.0-5.5, sn-3.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO106",
+    "q": "Gastric lipase % fat digestion?",
+    "options": [
+      "50%",
+      "10-30%",
+      "0%",
+      "80-90%"
+    ],
+    "answer": 1,
+    "explanation": "Gastric lipase 10-30%.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO107",
+    "q": "Gastric lipase important in?",
+    "options": [
+      "Elderly only",
+      "Adults only",
+      "Neonates",
+      "None"
+    ],
+    "answer": 2,
+    "explanation": "Important in neonates, pancreatic lipase immature.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO108",
+    "q": "Gastric lipase does NOT need?",
+    "options": [
+      "Bile salts",
+      "Water",
+      "Acid",
+      "Pepsin"
+    ],
+    "answer": 0,
+    "explanation": "Gastric lipase does not need bile salts, resistant to pepsin.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO109",
+    "q": "Primary bile acids are?",
+    "options": [
+      "Cholic + Chenodeoxycholic",
+      "Deoxycholic + Lithocholic",
+      "Glycocholic only",
+      "Taurocholic only"
+    ],
+    "answer": 0,
+    "explanation": "Primary: cholic + chenodeoxycholic.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO110",
+    "q": "Secondary bile acids are?",
+    "options": [
+      "Glycocholic",
+      "Deoxycholic + Lithocholic",
+      "Cholic + Chenodeoxycholic",
+      "Taurocholic"
+    ],
+    "answer": 1,
+    "explanation": "Secondary: deoxycholic + lithocholic via 7alpha-dehydroxylation by bacteria.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO111",
+    "q": "Bile conjugation ratio Glycine:Taurine?",
+    "options": [
+      "2:1",
+      "1:1",
+      "1:3",
+      "3:1"
+    ],
+    "answer": 3,
+    "explanation": "Glycine:Taurine 3:1.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO112",
+    "q": "CMC is?",
+    "options": [
+      "2-5 mM",
+      "50 mM",
+      "0.1 mM",
+      "20 mM"
+    ],
+    "answer": 0,
+    "explanation": "CMC ~2-5 mM, micelles 3-10 nm.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO113",
+    "q": "Emulsification increases surface area by?",
+    "options": [
+      "10-fold",
+      "2-fold",
+      "100-fold",
+      "1000-fold"
+    ],
+    "answer": 3,
+    "explanation": "Emulsification droplets <1 um, surface area 1000-fold.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO114",
+    "q": "Pancreatic lipase cleaves TG at?",
+    "options": [
+      "sn-3 only",
+      "sn-2 only",
+      "sn-1 and sn-3",
+      "sn-1 only"
+    ],
+    "answer": 2,
+    "explanation": "Pancreatic lipase sn-1+sn-3 -> 2-MAG + 2 FFA.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO115",
+    "q": "Pancreatic lipase product?",
+    "options": [
+      "Glycerol only",
+      "Glucose",
+      "3 FFA",
+      "2-MAG + 2 FFA"
+    ],
+    "answer": 3,
+    "explanation": "Pancreatic lipase -> 2-monoglyceride + 2 free fatty acids.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO116",
+    "q": "Colipase function?",
+    "options": [
+      "Activate trypsin",
+      "Make micelles",
+      "Anchor lipase to droplet",
+      "Digest phospholipid"
+    ],
+    "answer": 2,
+    "explanation": "Colipase binds bile salts + lipase, anchors to interface.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO117",
+    "q": "Colipase activated by?",
+    "options": [
+      "Enterokinase",
+      "Bile",
+      "Trypsin from procolipase",
+      "Pepsin"
+    ],
+    "answer": 2,
+    "explanation": "Procolipase activated by trypsin.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO118",
+    "q": "Phospholipase A2 cleaves at?",
+    "options": [
+      "sn-1",
+      "sn-1 and sn-3",
+      "sn-3",
+      "sn-2"
+    ],
+    "answer": 3,
+    "explanation": "PLA2 sn-2 -> lysolecithin + FFA.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO119",
+    "q": "Phospholipase A2 activated by?",
+    "options": [
+      "Acid",
+      "Pepsin",
+      "Trypsin",
+      "Bile"
+    ],
+    "answer": 2,
+    "explanation": "Prophospholipase A2 activated by trypsin.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO120",
+    "q": "Cholesterol esterase needs?",
+    "options": [
+      "Calcium only",
+      "Acid",
+      "Pepsin",
+      "Bile salts"
+    ],
+    "answer": 3,
+    "explanation": "Cholesterol ester hydrolase needs bile salts.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO121",
+    "q": "Chylomicron apolipoprotein?",
+    "options": [
+      "ApoB-48",
+      "ApoA",
+      "ApoE only",
+      "ApoB-100"
+    ],
+    "answer": 0,
+    "explanation": "Chylomicron ApoB-48.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO122",
+    "q": "MTP full name?",
+    "options": [
+      "None",
+      "Micellar Transport Protein",
+      "Microsomal Triglyceride Transfer Protein",
+      "Mitochondrial Transfer Protein"
+    ],
+    "answer": 2,
+    "explanation": "MTP/MTTP packages TG with ApoB-48.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO123",
+    "q": "Chylomicron size?",
+    "options": [
+      "80-500 nm",
+      "3-10 nm",
+      "10 nm",
+      "1 um"
+    ],
+    "answer": 0,
+    "explanation": "Chylomicrons 80-500 nm too large for capillaries.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO124",
+    "q": "Chylomicrons enter?",
+    "options": [
+      "Central lacteals",
+      "Portal vein",
+      "Bile duct",
+      "Hepatic artery"
+    ],
+    "answer": 0,
+    "explanation": "Lacteals -> thoracic duct -> left subclavian vein.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO125",
+    "q": "Short/medium chain FA (<10-12 C) go to?",
+    "options": [
+      "Lacteals",
+      "Lymph",
+      "Portal blood bound to albumin",
+      "Bile"
+    ],
+    "answer": 2,
+    "explanation": "Short/medium diffuse directly to portal blood.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO126",
+    "q": "Bile salts reabsorbed in?",
+    "options": [
+      "Jejunum",
+      "Terminal ileum via ASBT",
+      "Duodenum",
+      "Stomach"
+    ],
+    "answer": 1,
+    "explanation": "95% reabsorbed terminal ileum via ASBT SLC10A2.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO127",
+    "q": "Bile salt pool recycles?",
+    "options": [
+      "2 times",
+      "1 time",
+      "20 times",
+      "6-10 times/day"
+    ],
+    "answer": 3,
+    "explanation": "Pool 2.5-5.0g, recycles 6-10x/day, 5% lost.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO128",
+    "q": "Bile salt pool size?",
+    "options": [
+      "100 g",
+      "20 g",
+      "2.5-5.0 g",
+      "0.5 g"
+    ],
+    "answer": 2,
+    "explanation": "Pool 2.5-5.0g.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO129",
+    "q": "Faecal bile salt loss?",
+    "options": [
+      "0.2-0.6 g/day",
+      "5 g/day",
+      "0 g/day",
+      "10 g/day"
+    ],
+    "answer": 0,
+    "explanation": "5% lost 0.2-0.6g/day, replaced by synthesis from cholesterol.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO130",
+    "q": "Steatorrhoea is? ",
+    "options": [
+      ">7 g fat/day in stool",
+      "<7 g fat/day",
+      ">1 g fat/day",
+      "0 g fat/day"
+    ],
+    "answer": 0,
+    "explanation": "Steatorrhoea >7g fat/day, pale bulky foul-smelling floating stools.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO131",
+    "q": "Ezetimibe target?",
+    "options": [
+      "PepT1",
+      "SGLT1",
+      "ASBT",
+      "NPC1L1"
+    ],
+    "answer": 3,
+    "explanation": "NPC1L1 target of ezetimibe, cholesterol uptake.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO132",
+    "q": "Abetalipoproteinemia gene?",
+    "options": [
+      "SLC15A1",
+      "MTTP",
+      "SLC6A19",
+      "CFTR"
+    ],
+    "answer": 1,
+    "explanation": "Abetalipoproteinemia: MTTP mutation, no MTP.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO133",
+    "q": "Cystic fibrosis gene?",
+    "options": [
+      "SLC15A1",
+      "MTTP",
+      "CFTR Cl- channel",
+      "SLC6A19"
+    ],
+    "answer": 2,
+    "explanation": "CF: CFTR mutation -> viscous mucus -> EPI.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO134",
+    "q": "Gallstones form when?",
+    "options": [
+      "Low lecithin only",
+      "Cholesterol supersaturation",
+      "Low cholesterol",
+      "High bile salts"
+    ],
+    "answer": 1,
+    "explanation": "Cholesterol exceeds bile salt/lecithin solubilizing capacity.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO135",
+    "q": "Fat-soluble vitamin A deficiency?",
+    "options": [
+      "Ataxia",
+      "Bleeding",
+      "Rickets",
+      "Night blindness"
+    ],
+    "answer": 3,
+    "explanation": "Vit A: night blindness, hyperkeratosis.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO136",
+    "q": "Fat-soluble vitamin D deficiency?",
+    "options": [
+      "Osteomalacia / Rickets",
+      "Bleeding",
+      "Night blindness",
+      "Ataxia"
+    ],
+    "answer": 0,
+    "explanation": "Vit D: osteomalacia/rickets, hypocalcaemia.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO137",
+    "q": "Fat-soluble vitamin E deficiency?",
+    "options": [
+      "Night blindness",
+      "Spinocerebellar ataxia / haemolysis",
+      "Bleeding",
+      "Rickets"
+    ],
+    "answer": 1,
+    "explanation": "Vit E: ataxia, haemolytic anaemia.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO138",
+    "q": "Fat-soluble vitamin K deficiency?",
+    "options": [
+      "Ataxia",
+      "Rickets",
+      "Night blindness",
+      "Bleeding / coagulopathy"
+    ],
+    "answer": 3,
+    "explanation": "Vit K: hypoprothrombinemia, bleeding.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO139",
+    "q": "MGAT/DGAT do?",
+    "options": [
+      "Re-esterify 2-MAG + FFA -> TG",
+      "Hydrolyse TG",
+      "Digest phospholipid",
+      "Make micelles"
+    ],
+    "answer": 0,
+    "explanation": "MGAT/DGAT monoacylglycerol pathway in SER.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO140",
+    "q": "ACAT2 does?",
+    "options": [
+      "Digest protein",
+      "Make micelles",
+      "Re-esterify cholesterol",
+      "Hydrolyse TG"
+    ],
+    "answer": 2,
+    "explanation": "ACAT2: cholesterol -> cholesterol ester.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO141",
+    "q": "FATP4 / CD36 do?",
+    "options": [
+      "Apical FA uptake",
+      "Peptide uptake",
+      "Glucose uptake",
+      "Bile reabsorption"
+    ],
+    "answer": 0,
+    "explanation": "FATP4, FAT/CD36 mediate FA uptake.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO142",
+    "q": "Mixed micelles cross?",
+    "options": [
+      "Portal vein",
+      "Lymph",
+      "Unstirred water layer",
+      "Bile duct"
+    ],
+    "answer": 2,
+    "explanation": "Micelles diffuse across UWL, dissociate at acidic microclimate.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO143",
+    "q": "Bile salts NOT absorbed in?",
+    "options": [
+      "Duodenum / Jejunum",
+      "Terminal ileum",
+      "Portal blood",
+      "Liver"
+    ],
+    "answer": 0,
+    "explanation": "Bile salts NOT absorbed duodenum/jejunum, stay to solubilize.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO144",
+    "q": "Hepatocyte bile salt uptake via?",
+    "options": [
+      "PepT1",
+      "NTCP SLC10A1",
+      "SGLT1",
+      "ASBT"
+    ],
+    "answer": 1,
+    "explanation": "NTCP hepatocyte uptake for re-secretion.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO145",
+    "q": "Lymphatic obstruction cause of steatorrhoea?",
+    "options": [
+      "Pancreatitis",
+      "Coeliac",
+      "Intestinal lymphangiectasia / Whipple",
+      "Biliary obstruction"
+    ],
+    "answer": 2,
+    "explanation": "Lymphatic obstruction blocks lacteals.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO146",
+    "q": "Mucosal defect cause of steatorrhoea?",
+    "options": [
+      "Celiac / tropical sprue",
+      "Whipple",
+      "Pancreatitis",
+      "Biliary obstruction"
+    ],
+    "answer": 0,
+    "explanation": "Mucosal: celiac, sprue villous atrophy.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO147",
+    "q": "Intraluminal defect cause of steatorrhoea?",
+    "options": [
+      "Whipple",
+      "Celiac",
+      "Lymphangiectasia",
+      "Pancreatic lipase / bile salt deficiency"
+    ],
+    "answer": 3,
+    "explanation": "Intraluminal: lipase deficiency or bile salt deficiency.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO148",
+    "q": "Bile-salt-activated lipase hydrolyses?",
+    "options": [
+      "Protein only",
+      "Bile only",
+      "Carbs only",
+      "TG, phospholipid, retinyl esters"
+    ],
+    "answer": 3,
+    "explanation": "Bile-salt-activated lipase wide substrate.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO149",
+    "q": "Phospholipase B cleaves?",
+    "options": [
+      "Protein",
+      "Carbs",
+      "TG",
+      "Lysophospholipids -> phosphorylcholine + FFA"
+    ],
+    "answer": 3,
+    "explanation": "Phospholipase B further cleaves lysophospholipids.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO150",
+    "q": "Chylomicron TG %?",
+    "options": [
+      "50%",
+      "85-90%",
+      "10%",
+      "5%"
+    ],
+    "answer": 1,
+    "explanation": "Chylomicron TG 85-90%.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO151",
+    "q": "Stool elastase low in?",
+    "options": [
+      "Hartnup",
+      "Chronic pancreatitis / EPI",
+      "Lactose intolerance",
+      "Celiac"
+    ],
+    "answer": 1,
+    "explanation": "Low stool elastase = EPI.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO152",
+    "q": "Coconut oil FA are?",
+    "options": [
+      "Short/medium chain -> portal",
+      "Long chain -> lacteal",
+      "Carb",
+      "Protein"
+    ],
+    "answer": 0,
+    "explanation": "Coconut oil short/medium -> portal.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO153",
+    "q": "Bile salts planar structure?",
+    "options": [
+      "Both hydrophobic",
+      "Hydrophobic one face, hydrophilic other",
+      "No structure",
+      "Both hydrophilic"
+    ],
+    "answer": 1,
+    "explanation": "Bile salts amphipathic planar.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO154",
+    "q": "Emulsion droplets size after bile?",
+    "options": [
+      "10 um",
+      "<1 um",
+      "100 um",
+      "1 mm"
+    ],
+    "answer": 1,
+    "explanation": "Emulsion droplets <1 um.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO155",
+    "q": "Pancreatic lipase displaced by?",
+    "options": [
+      "Pepsin",
+      "Trypsin",
+      "Acid",
+      "Bile salts alone (needs colipase)"
+    ],
+    "answer": 3,
+    "explanation": "Bile salts displace lipase, colipase anchors it.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO156",
+    "q": "Chylomicrons secreted via?",
+    "options": [
+      "Exocytosis basolateral -> lacteal",
+      "Bile duct",
+      "Apical",
+      "Portal vein"
+    ],
+    "answer": 0,
+    "explanation": "Exocytosis basolateral into lacteals.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO157",
+    "q": "Enterocyte FABP transports?",
+    "options": [
+      "Bile to liver",
+      "Peptides",
+      "FA to SER",
+      "Glucose to blood"
+    ],
+    "answer": 2,
+    "explanation": "FABP transports FA to SER.",
+    "topic": "Lipid Digestion",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO158",
+    "q": "Liver weight adult?",
+    "options": [
+      "0.5 kg",
+      "3 kg",
+      "0.2 kg",
+      "1.4-1.6 kg"
+    ],
+    "answer": 3,
+    "explanation": "Liver 1.4-1.6kg, ~2% body weight, largest internal organ/gland.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO159",
+    "q": "Liver lies mainly in?",
+    "options": [
+      "Pelvis",
+      "Left hypochondrium",
+      "Left iliac fossa",
+      "Right hypochondrium + epigastrium"
+    ],
+    "answer": 3,
+    "explanation": "Liver right upper abdomen under diaphragm.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO160",
+    "q": "Right lobe is?",
+    "options": [
+      "Smallest",
+      "1/2",
+      "~5/6 of organ, largest",
+      "1/4"
+    ],
+    "answer": 2,
+    "explanation": "Right lobe largest ~5/6.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO161",
+    "q": "Caudate lobe location?",
+    "options": [
+      "Anterior",
+      "Posterior between IVC and fissure for lig. venosum",
+      "Inferior gallbladder",
+      "Left"
+    ],
+    "answer": 1,
+    "explanation": "Caudate posterior between IVC and lig. venosum.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO162",
+    "q": "Quadrate lobe location?",
+    "options": [
+      "Anterior",
+      "Posterior",
+      "Inferior between gallbladder and fissure for lig. teres",
+      "Left"
+    ],
+    "answer": 2,
+    "explanation": "Quadrate inferior between gallbladder and lig. teres.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO163",
+    "q": "Falciform ligament marks?",
+    "options": [
+      "Liver vs spleen",
+      "Bile vs blood",
+      "Right vs left lobe boundary",
+      "Portal vs artery"
+    ],
+    "answer": 2,
+    "explanation": "Falciform marks right/left surface boundary.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO164",
+    "q": "Ligamentum teres is remnant of?",
+    "options": [
+      "Vitelline vein",
+      "Fetal umbilical vein",
+      "Urachus",
+      "Ductus arteriosus"
+    ],
+    "answer": 1,
+    "explanation": "Lig. teres remnant fetal umbilical vein.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO165",
+    "q": "Glisson's capsule is?",
+    "options": [
+      "Mucosa",
+      "Serosa only",
+      "Thin fibrous capsule of liver",
+      "Peritoneum only"
+    ],
+    "answer": 2,
+    "explanation": "Glisson's capsule fibrous, extends along portal tracts.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO166",
+    "q": "Bare area of liver is?",
+    "options": [
+      "Porta hepatis",
+      "Covered by peritoneum",
+      "No peritoneum, attaches to diaphragm",
+      "Gallbladder fossa"
+    ],
+    "answer": 2,
+    "explanation": "Bare area no peritoneum.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO167",
+    "q": "Porta hepatis contains?",
+    "options": [
+      "Only artery",
+      "Only portal vein",
+      "Portal vein + hepatic artery + hepatic ducts",
+      "Only bile duct"
+    ],
+    "answer": 2,
+    "explanation": "Porta: portal vein, hepatic artery proper, right/left hepatic ducts.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO168",
+    "q": "Hepatoduodenal ligament is?",
+    "options": [
+      "Greater omentum",
+      "Round",
+      "Free edge of lesser omentum",
+      "Falciform"
+    ],
+    "answer": 2,
+    "explanation": "Hepatoduodenal ligament free edge lesser omentum.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO169",
+    "q": "Couinaud segments?",
+    "options": [
+      "4",
+      "12",
+      "8 functionally independent",
+      "2"
+    ],
+    "answer": 2,
+    "explanation": "Couinaud 8 segments, each own portal/artery/bile.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO170",
+    "q": "Bile flow: canaliculi -> ?",
+    "options": [
+      "Canals of Hering -> interlobular ducts",
+      "Portal vein",
+      "Hepatic artery",
+      "Central vein"
+    ],
+    "answer": 0,
+    "explanation": "Canaliculi -> Canals of Hering -> interlobular bile ducts.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO171",
+    "q": "Common hepatic duct + cystic duct = ?",
+    "options": [
+      "Hepatic artery",
+      "Portal vein",
+      "Pancreatic duct",
+      "Common bile duct"
+    ],
+    "answer": 3,
+    "explanation": "Common hepatic + cystic = common bile duct.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO172",
+    "q": "Portal vein % flow?",
+    "options": [
+      "~75% nutrient-rich",
+      "~50%",
+      "~25%",
+      "100%"
+    ],
+    "answer": 0,
+    "explanation": "Portal ~75% flow, nutrient-rich.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO173",
+    "q": "Hepatic artery % flow?",
+    "options": [
+      "~25% oxygen-rich",
+      "~75%",
+      "~50%",
+      "100%"
+    ],
+    "answer": 0,
+    "explanation": "Hepatic artery ~25%, oxygen-rich.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO174",
+    "q": "Hepatic arterial buffer response uses?",
+    "options": [
+      "Insulin",
+      "Adenosine",
+      "Bile",
+      "Glucagon"
+    ],
+    "answer": 1,
+    "explanation": "Adenosine-mediated buffer: portal falls -> artery dilates.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO175",
+    "q": "Liver blood reservoir?",
+    "options": [
+      "50%",
+      "0%",
+      "1%",
+      "10-15% total blood volume"
+    ],
+    "answer": 3,
+    "explanation": "Liver stores 10-15% blood volume.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO176",
+    "q": "Portal hypertension -> ?",
+    "options": [
+      "Diabetes",
+      "Varices / haemorrhoids / caput medusae / splenomegaly / ascites",
+      "Jaundice only",
+      "Anaemia only"
+    ],
+    "answer": 1,
+    "explanation": "Portal hypertension -> varices, haemorrhoids, caput medusae, splenomegaly, ascites.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO177",
+    "q": "Functional unit liver?",
+    "options": [
+      "Villus",
+      "Alveolus",
+      "Hepatic lobule",
+      "Nephron"
+    ],
+    "answer": 2,
+    "explanation": "Hepatic lobule hexagonal, central vein.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO178",
+    "q": "Acinus is?",
+    "options": [
+      "Anatomical lobe",
+      "Bile duct",
+      "Sinusoid only",
+      "Functional unit around portal triad, zones 1-3"
+    ],
+    "answer": 3,
+    "explanation": "Acinus around portal triad, zones 1-3.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO179",
+    "q": "Blood flow in lobule?",
+    "options": [
+      "Artery -> bile",
+      "Portal triad -> sinusoid -> central vein",
+      "Bile -> blood",
+      "Central -> triad"
+    ],
+    "answer": 1,
+    "explanation": "Blood triad -> sinusoid -> central vein.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO180",
+    "q": "Bile flow in lobule?",
+    "options": [
+      "Artery -> vein",
+      "Canaliculi -> bile ducts (opposite blood)",
+      "Same as blood",
+      "Central -> triad"
+    ],
+    "answer": 1,
+    "explanation": "Bile opposite blood flow.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO181",
+    "q": "Space of Disse is?",
+    "options": [
+      "Between sinusoid and hepatocyte",
+      "Inside bile duct",
+      "Inside hepatocyte",
+      "Inside portal vein"
+    ],
+    "answer": 0,
+    "explanation": "Space of Disse between sinusoidal endothelium and hepatocytes.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO182",
+    "q": "Sinusoidal endothelium is?",
+    "options": [
+      "Continuous",
+      "Fenestrated sieve",
+      "Muscular",
+      "No fenestrae"
+    ],
+    "answer": 1,
+    "explanation": "Fenestrated sieve allows exchange.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO183",
+    "q": "Hepatocytes % volume?",
+    "options": [
+      "~50%",
+      "~10%",
+      "~80%",
+      "~20%"
+    ],
+    "answer": 2,
+    "explanation": "Hepatocytes ~80% volume, do most work.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO184",
+    "q": "Kupffer cells are?",
+    "options": [
+      "Stellate",
+      "Liver macrophages",
+      "Hepatocytes",
+      "Endothelial"
+    ],
+    "answer": 1,
+    "explanation": "Kupffer sinusoidal macrophages, defence.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO185",
+    "q": "Stellate / Ito cells store?",
+    "options": [
+      "Vitamin A",
+      "Bile",
+      "Vitamin D",
+      "Iron"
+    ],
+    "answer": 0,
+    "explanation": "Stellate store Vit A, cause fibrosis when activated.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO186",
+    "q": "Cholangiocytes do?",
+    "options": [
+      "Make albumin",
+      "Store Vit A",
+      "Phagocytosis",
+      "Modify bile, secrete bicarbonate + water"
+    ],
+    "answer": 3,
+    "explanation": "Cholangiocytes modify bile, secrete HCO3- + water.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO187",
+    "q": "Zone 1 (periportal) specialises in?",
+    "options": [
+      "Drug metabolism",
+      "Gluconeogenesis + urea synthesis",
+      "Glycolysis + lipogenesis",
+      "Ketogenesis only"
+    ],
+    "answer": 1,
+    "explanation": "Zone 1 periportal: gluconeogenesis, urea.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO188",
+    "q": "Zone 3 (pericentral) specialises in?",
+    "options": [
+      "Glycolysis + lipogenesis + drug metabolism",
+      "Urea",
+      "Gluconeogenesis",
+      "Bile synthesis only"
+    ],
+    "answer": 0,
+    "explanation": "Zone 3 pericentral: glycolysis, lipogenesis, CYP450 drug metabolism.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO189",
+    "q": "Zone most vulnerable to ischaemia / paracetamol?",
+    "options": [
+      "All equal",
+      "Zone 1",
+      "Zone 3",
+      "Zone 2"
+    ],
+    "answer": 2,
+    "explanation": "Zone 3 furthest from O2, most CYP450 -> vulnerable.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO190",
+    "q": "Rough ER in hepatocyte makes?",
+    "options": [
+      "Drug metabolism",
+      "Bile acids",
+      "Glycogen",
+      "Plasma proteins (albumin, clotting)"
+    ],
+    "answer": 3,
+    "explanation": "RER: plasma proteins.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO191",
+    "q": "Smooth ER in hepatocyte does?",
+    "options": [
+      "Drug metabolism + steroid/cholesterol + glucose-6-phosphatase + bilirubin conjugation",
+      "Protein synthesis",
+      "Phagocytosis",
+      "Glycogen storage"
+    ],
+    "answer": 0,
+    "explanation": "SER: CYP450, steroid, glucose-6-phosphatase, conjugation.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO192",
+    "q": "Mitochondria in hepatocyte do?",
+    "options": [
+      "Protein synthesis",
+      "Vit A storage",
+      "Bile modification",
+      "FA oxidation + ketogenesis + urea first steps + ATP"
+    ],
+    "answer": 3,
+    "explanation": "Mitochondria: beta-oxidation, ketogenesis, urea 1-2, ATP.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO193",
+    "q": "Golgi in hepatocyte does?",
+    "options": [
+      "Process/package proteins + lipoproteins",
+      "Drug metabolism",
+      "Phagocytosis",
+      "Glycogen"
+    ],
+    "answer": 0,
+    "explanation": "Golgi: processing/packaging proteins/lipoproteins.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO194",
+    "q": "Peroxisomes do?",
+    "options": [
+      "Urea",
+      "Protein synthesis",
+      "Glycogen",
+      "Breakdown very long chain FA + H2O2 + bile acid steps"
+    ],
+    "answer": 3,
+    "explanation": "Peroxisomes: VLCFA, H2O2, bile acid steps.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO195",
+    "q": "Lysosomes do?",
+    "options": [
+      "Drug metabolism",
+      "Bile",
+      "Protein synthesis",
+      "Digest worn organelles + iron as haemosiderin"
+    ],
+    "answer": 3,
+    "explanation": "Lysosomes: digestion, iron haemosiderin.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO196",
+    "q": "Glycogenesis is?",
+    "options": [
+      "Glycogen breakdown",
+      "Glycogen synthesis",
+      "Fat synthesis",
+      "Glucose synthesis"
+    ],
+    "answer": 1,
+    "explanation": "Glycogenesis: glycogen synthesis.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO197",
+    "q": "Glycogenolysis is?",
+    "options": [
+      "Glycogen synthesis",
+      "Fat breakdown",
+      "Glucose synthesis",
+      "Glycogen breakdown to glucose"
+    ],
+    "answer": 3,
+    "explanation": "Glycogenolysis: breakdown to glucose.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO198",
+    "q": "Gluconeogenesis is?",
+    "options": [
+      "Glucose from non-carb (lactate, glycerol, aa)",
+      "Protein from glucose",
+      "Glucose from glycogen",
+      "Fat from glucose"
+    ],
+    "answer": 0,
+    "explanation": "Gluconeogenesis: lactate, glycerol, aa -> glucose.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO199",
+    "q": "Only liver (+kidney) can release free glucose because?",
+    "options": [
+      "Glucokinase",
+      "Glucose-6-phosphatase",
+      "Glycogen synthase",
+      "Hexokinase"
+    ],
+    "answer": 1,
+    "explanation": "Glucose-6-phosphatase liver+kidney only, muscle lacks it.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO200",
+    "q": "Muscle glycogen cannot raise blood glucose because?",
+    "options": [
+      "No glucagon",
+      "No glucose-6-phosphatase",
+      "No insulin",
+      "No glycogen"
+    ],
+    "answer": 1,
+    "explanation": "Muscle glycogen used only inside muscle.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO201",
+    "q": "Fed 0-4h liver does?",
+    "options": [
+      "Ketogenesis",
+      "Gluconeogenesis",
+      "Stores glycogen, makes fat",
+      "Glycogenolysis"
+    ],
+    "answer": 2,
+    "explanation": "Fed 0-4h: dietary glucose -> glycogen + fat.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO202",
+    "q": "Post-absorptive 4-16h liver does?",
+    "options": [
+      "Gluconeogenesis only",
+      "Glycogenolysis dominates",
+      "Lipogenesis",
+      "Ketogenesis only"
+    ],
+    "answer": 1,
+    "explanation": "4-16h: glycogenolysis dominates.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO203",
+    "q": "Fasting 16-48h liver does?",
+    "options": [
+      "Gluconeogenesis + ketogenesis begins",
+      "Lipogenesis",
+      "Glycogen only",
+      "No activity"
+    ],
+    "answer": 0,
+    "explanation": "16-48h: gluconeogenesis rises, ketogenesis begins.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO204",
+    "q": "Starvation >2 days liver does?",
+    "options": [
+      "No activity",
+      "Glycogen only",
+      "Lipogenesis",
+      "Heavy gluconeogenesis + ketone production"
+    ],
+    "answer": 3,
+    "explanation": ">2 days: heavy gluconeogenesis + ketones spare glucose.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO205",
+    "q": "Insulin effect on liver?",
+    "options": [
+      "Stimulates ketogenesis",
+      "Stimulates gluconeogenesis",
+      "Promotes glycogen + lipogenesis, inhibits glycogenolysis/gluconeogenesis",
+      "No effect"
+    ],
+    "answer": 2,
+    "explanation": "Insulin: uptake, glycogen, lipogenesis; inhibits breakdown.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO206",
+    "q": "Glucagon effect on liver?",
+    "options": [
+      "Stimulates lipogenesis",
+      "No effect",
+      "Stimulates glycogenolysis + gluconeogenesis + ketogenesis",
+      "Inhibits gluconeogenesis"
+    ],
+    "answer": 2,
+    "explanation": "Glucagon: glycogenolysis, gluconeogenesis, ketogenesis.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO207",
+    "q": "Adrenaline effect on liver?",
+    "options": [
+      "Stimulates lipogenesis",
+      "No effect",
+      "Inhibits glucose",
+      "Stimulates glycogenolysis + glucose output"
+    ],
+    "answer": 3,
+    "explanation": "Adrenaline: glycogenolysis + glucose output.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO208",
+    "q": "Cortisol effect on liver?",
+    "options": [
+      "Stimulates lipogenesis",
+      "Increases gluconeogenic enzymes + aa supply",
+      "No effect",
+      "Decreases gluconeogenesis"
+    ],
+    "answer": 1,
+    "explanation": "Cortisol: gluconeogenic enzymes + aa supply.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO209",
+    "q": "Cori cycle is?",
+    "options": [
+      "Fat -> glucose",
+      "Protein -> fat",
+      "Lactate from muscle/RBC -> liver -> glucose",
+      "Glucose -> lactate"
+    ],
+    "answer": 2,
+    "explanation": "Cori: lactate -> liver gluconeogenesis -> glucose.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO210",
+    "q": "Glucose-alanine cycle is?",
+    "options": [
+      "Lactate -> fat",
+      "Glycerol -> fat",
+      "Glucose -> protein",
+      "Alanine from muscle -> liver -> glucose"
+    ],
+    "answer": 3,
+    "explanation": "Alanine cycle: muscle alanine -> liver glucose.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO211",
+    "q": "Fructose metabolism: fructokinase bypasses?",
+    "options": [
+      "No step",
+      "Glycogen step",
+      "Urea step",
+      "Key control step -> drives fat synthesis"
+    ],
+    "answer": 3,
+    "explanation": "Fructose phosphorylated by fructokinase, bypasses control -> lipogenesis.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO212",
+    "q": "Galactosaemia is?",
+    "options": [
+      "Deficiency of galactose enzymes -> metabolites damage liver, avoid milk",
+      "Vit deficiency",
+      "Excess galactose intake",
+      "Iron overload"
+    ],
+    "answer": 0,
+    "explanation": "Galactosaemia: enzyme deficiency, avoid milk.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO213",
+    "q": "Von Gierke disease is?",
+    "options": [
+      "Glucose-6-phosphatase deficiency -> fasting hypoglycaemia + hepatomegaly",
+      "Insulin excess",
+      "Glycogen synthase excess",
+      "Glucagon excess"
+    ],
+    "answer": 0,
+    "explanation": "Von Gierke: glucose-6-phosphatase deficiency.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO214",
+    "q": "Lipogenesis enzymes are?",
+    "options": [
+      "Lipase",
+      "Acetyl-CoA carboxylase + fatty acid synthase -> palmitic acid",
+      "CYP450",
+      "Amylase"
+    ],
+    "answer": 1,
+    "explanation": "Lipogenesis: acetyl-CoA carboxylase + FAS -> palmitic acid.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO215",
+    "q": "Lipogenesis in Zone?",
+    "options": [
+      "Zone 2",
+      "None",
+      "Zone 1",
+      "Zone 3"
+    ],
+    "answer": 3,
+    "explanation": "Lipogenesis mainly Zone 3.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO216",
+    "q": "Beta-oxidation in Zone?",
+    "options": [
+      "Zone 2",
+      "None",
+      "Zone 1",
+      "Zone 3"
+    ],
+    "answer": 2,
+    "explanation": "Beta-oxidation mainly Zone 1, provides energy for gluconeogenesis/urea.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO217",
+    "q": "Beta-oxidation needs?",
+    "options": [
+      "Bile",
+      "Glucose",
+      "Insulin",
+      "Carnitine shuttle to mitochondria"
+    ],
+    "answer": 3,
+    "explanation": "FA enter mitochondria via carnitine shuttle.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO218",
+    "q": "VLDL made by?",
+    "options": [
+      "Intestine",
+      "Muscle",
+      "Kidney",
+      "Liver, ApoB-100, exports TG + cholesterol"
+    ],
+    "answer": 3,
+    "explanation": "VLDL liver ApoB-100 exports endogenous TG/cholesterol.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO219",
+    "q": "LDL formed from?",
+    "options": [
+      "HDL",
+      "Chylomicron",
+      "VLDL in blood",
+      "Bile"
+    ],
+    "answer": 2,
+    "explanation": "LDL formed from VLDL, main cholesterol carrier to tissues.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO220",
+    "q": "LDL uptake by liver?",
+    "options": [
+      "10%",
+      "100%",
+      "0%",
+      "Up to 70% via LDL receptors"
+    ],
+    "answer": 3,
+    "explanation": "Up to 70% LDL taken up by hepatocyte LDL receptors.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO221",
+    "q": "HDL does?",
+    "options": [
+      "Reverse cholesterol transport to liver -> bile",
+      "Make TG",
+      "Deliver cholesterol to tissues",
+      "Make bile only"
+    ],
+    "answer": 0,
+    "explanation": "HDL collects cholesterol -> liver -> bile excretion.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO222",
+    "q": "Chylomicron remnant cleared by?",
+    "options": [
+      "Liver via ApoE receptors",
+      "Spleen",
+      "Kidney",
+      "Muscle"
+    ],
+    "answer": 0,
+    "explanation": "Chylomicron remnant cleared by liver ApoE receptors.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO223",
+    "q": "HMG-CoA reductase is?",
+    "options": [
+      "Amylase",
+      "Lipase",
+      "Rate-limiting cholesterol synthesis, statin target",
+      "Bile acid synthesis"
+    ],
+    "answer": 2,
+    "explanation": "HMG-CoA reductase rate-limiting, statin target.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO224",
+    "q": "CYP7A1 is?",
+    "options": [
+      "Amylase",
+      "Lipase",
+      "Statin target",
+      "Cholesterol 7-alpha-hydroxylase -> bile acids, main cholesterol removal"
+    ],
+    "answer": 3,
+    "explanation": "CYP7A1 converts cholesterol -> bile acids, main removal.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO225",
+    "q": "Ketone bodies are?",
+    "options": [
+      "Acetoacetate + beta-hydroxybutyrate + acetone",
+      "Glucose + fructose",
+      "TG + cholesterol",
+      "Urea + ammonia"
+    ],
+    "answer": 0,
+    "explanation": "Ketones: acetoacetate, beta-hydroxybutyrate, acetone.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO226",
+    "q": "Liver cannot use ketones because?",
+    "options": [
+      "Lacks mitochondria",
+      "Lacks enzyme to activate them",
+      "Lacks fat",
+      "Lacks glucose"
+    ],
+    "answer": 1,
+    "explanation": "Liver lacks ketone activation enzyme.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO227",
+    "q": "Fatty liver / steatosis is?",
+    "options": [
+      "Protein accumulation",
+      "Iron accumulation",
+      "Bile accumulation",
+      "TG accumulation in hepatocytes"
+    ],
+    "answer": 3,
+    "explanation": "Steatosis: TG accumulates when in/made faster than oxidised/exported.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO228",
+    "q": "MASLD formerly?",
+    "options": [
+      "Non-alcoholic fatty liver disease",
+      "Cirrhosis",
+      "Alcoholic liver",
+      "Viral hepatitis"
+    ],
+    "answer": 0,
+    "explanation": "MASLD formerly NAFLD.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO229",
+    "q": "Transamination needs?",
+    "options": [
+      "Vit D",
+      "Vit B6 pyridoxal phosphate",
+      "Vit C",
+      "Iron"
+    ],
+    "answer": 1,
+    "explanation": "Transamination aminotransferases need B6.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO230",
+    "q": "ALT/AST leak when?",
+    "options": [
+      "Heart only",
+      "Muscle only",
+      "Kidney only",
+      "Hepatocytes damaged"
+    ],
+    "answer": 3,
+    "explanation": "ALT/AST leak when hepatocytes damaged -> markers of injury.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO231",
+    "q": "Deamination via?",
+    "options": [
+      "Amylase",
+      "Glutamate dehydrogenase -> NH3 + alpha-ketoglutarate",
+      "Pepsin",
+      "Lipase"
+    ],
+    "answer": 1,
+    "explanation": "Glutamate dehydrogenase deamination -> NH3.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO232",
+    "q": "Urea cycle step 1 enzyme?",
+    "options": [
+      "Arginase",
+      "OTC",
+      "Carbamoyl phosphate synthetase I (rate-limiting)",
+      "ALT"
+    ],
+    "answer": 2,
+    "explanation": "Step 1: NH3 + HCO3- + 2 ATP -> carbamoyl phosphate, CPS-I, mitochondria.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO233",
+    "q": "Urea cycle step 2 enzyme?",
+    "options": [
+      "ALT",
+      "Arginase",
+      "Ornithine transcarbamylase",
+      "CPS-I"
+    ],
+    "answer": 2,
+    "explanation": "Step 2: carbamoyl phosphate + ornithine -> citrulline, OTC, mitochondria.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO234",
+    "q": "Urea cycle steps 1-2 location?",
+    "options": [
+      "Lysosome",
+      "Mitochondria",
+      "Cytosol",
+      "Nucleus"
+    ],
+    "answer": 1,
+    "explanation": "Steps 1-2 mitochondria, 3-5 cytosol.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO235",
+    "q": "Urea cycle steps 3-5 location?",
+    "options": [
+      "Nucleus",
+      "Cytosol",
+      "Mitochondria",
+      "Lysosome"
+    ],
+    "answer": 1,
+    "explanation": "Steps 3-5 cytosol: argininosuccinate synthetase, lyase, arginase.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO236",
+    "q": "Albumin level?",
+    "options": [
+      "35-50 g/L, half-life ~20 days",
+      "100 g/L",
+      "1 g/L",
+      "10 g/L"
+    ],
+    "answer": 0,
+    "explanation": "Albumin 35-50 g/L, half-life ~20 days, oncotic pressure.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO237",
+    "q": "Albumin carries?",
+    "options": [
+      "Bilirubin, FA, hormones, calcium, drugs",
+      "Oxygen only",
+      "CO2 only",
+      "Glucose only"
+    ],
+    "answer": 0,
+    "explanation": "Albumin carries bilirubin, FA, hormones, Ca, drugs.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO238",
+    "q": "Transport proteins made by liver?",
+    "options": [
+      "Myoglobin",
+      "Transferrin, ceruloplasmin, retinol-binding, haptoglobin, SHBG, TBG, CBG",
+      "Collagen only",
+      "Haemoglobin only"
+    ],
+    "answer": 1,
+    "explanation": "Liver makes transferrin (iron), ceruloplasmin (copper), etc.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO239",
+    "q": "Clotting factors made by liver?",
+    "options": [
+      "Only Vit K",
+      "Only platelets",
+      "Most factors + fibrinogen",
+      "Only haemoglobin"
+    ],
+    "answer": 2,
+    "explanation": "Liver makes most clotting factors + fibrinogen.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO240",
+    "q": "Vit K-dependent factors?",
+    "options": [
+      "Fibrinogen only",
+      "V, VIII, XI",
+      "XIII only",
+      "II, VII, IX, X + Protein C/S"
+    ],
+    "answer": 3,
+    "explanation": "Vit K: II, VII, IX, X + Protein C/S.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO241",
+    "q": "Factor VII half-life?",
+    "options": [
+      "10 days",
+      "20 days",
+      "1 month",
+      "4-6h shortest -> PT/INR sensitive"
+    ],
+    "answer": 3,
+    "explanation": "Factor VII 4-6h shortest, PT/INR early marker synthetic function.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO242",
+    "q": "Bile volume/day?",
+    "options": [
+      "50 mL",
+      "5000 mL",
+      "0 mL",
+      "500-1000 mL/day"
+    ],
+    "answer": 3,
+    "explanation": "Bile 500-1000 mL/day.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO243",
+    "q": "Bile composition?",
+    "options": [
+      "100% bile salts",
+      "97% water, bile salts ~50% solids",
+      "No water",
+      "50% water"
+    ],
+    "answer": 1,
+    "explanation": "Bile 97% water, bile salts ~50% solids.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO244",
+    "q": "Bile acids made from?",
+    "options": [
+      "Cholesterol",
+      "Glucose",
+      "Protein",
+      "Fatty acids only"
+    ],
+    "answer": 0,
+    "explanation": "Bile acids from cholesterol.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO245",
+    "q": "CCK after fatty meal does?",
+    "options": [
+      "Gallbladder contraction",
+      "Liver growth",
+      "Bile synthesis",
+      "Acid secretion"
+    ],
+    "answer": 0,
+    "explanation": "CCK: gallbladder contraction after fatty meal.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO246",
+    "q": "Secretin does?",
+    "options": [
+      "Stimulates bicarbonate + water in bile",
+      "Acid secretion",
+      "Liver growth",
+      "Gallbladder contraction"
+    ],
+    "answer": 0,
+    "explanation": "Secretin: bicarbonate + water in bile.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO247",
+    "q": "Bilirubin from?",
+    "options": [
+      "Protein breakdown",
+      "Glucose breakdown",
+      "Haem breakdown",
+      "Lipid breakdown"
+    ],
+    "answer": 2,
+    "explanation": "Bilirubin from haem -> biliverdin -> bilirubin.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO248",
+    "q": "Unconjugated bilirubin transported bound to?",
+    "options": [
+      "Haemoglobin",
+      "Albumin",
+      "Globulin",
+      "Transferrin"
+    ],
+    "answer": 1,
+    "explanation": "Unconjugated bilirubin bound to albumin to liver.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO249",
+    "q": "Bilirubin conjugation enzyme?",
+    "options": [
+      "Alcohol dehydrogenase",
+      "Biliverdin reductase",
+      "UDP-glucuronosyltransferase",
+      "Haem oxygenase"
+    ],
+    "answer": 2,
+    "explanation": "Conjugation: UDP-glucuronosyltransferase -> conjugated bilirubin.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO250",
+    "q": "Conjugated bilirubin is?",
+    "options": [
+      "Fat-soluble only",
+      "Water-soluble, excreted in bile/urine",
+      "Bound to albumin only",
+      "Not excreted"
+    ],
+    "answer": 1,
+    "explanation": "Conjugated water-soluble -> bile/urine.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO251",
+    "q": "Urobilinogen / stercobilin formed in?",
+    "options": [
+      "Blood",
+      "Liver",
+      "Gut by bacteria from bilirubin",
+      "Kidney"
+    ],
+    "answer": 2,
+    "explanation": "Gut bacteria convert bilirubin -> urobilinogen -> stercobilin (brown stool).",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO252",
+    "q": "Pre-hepatic jaundice due to?",
+    "options": [
+      "Liver cell failure",
+      "Bile duct obstruction",
+      "Excess haemolysis",
+      "Gallstone"
+    ],
+    "answer": 2,
+    "explanation": "Pre-hepatic: haemolysis, unconjugated.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO253",
+    "q": "Post-hepatic jaundice due to?",
+    "options": [
+      "Haemolysis",
+      "Anaemia",
+      "Hepatitis only",
+      "Bile duct obstruction"
+    ],
+    "answer": 3,
+    "explanation": "Post-hepatic obstructive: bile duct block, conjugated, pale stool, dark urine, pruritus.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO254",
+    "q": "Obstructive jaundice bleeding due to?",
+    "options": [
+      "No bile -> no Vit K absorption -> low II/VII/IX/X",
+      "Low platelets only",
+      "Low albumin",
+      "High bilirubin"
+    ],
+    "answer": 0,
+    "explanation": "Obstruction -> no bile -> no Vit K -> low factors -> bleeding, corrected by Vit K.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO255",
+    "q": "Phase 0 detox is?",
+    "options": [
+      "Excretion",
+      "Oxidation",
+      "Uptake via OATP",
+      "Conjugation"
+    ],
+    "answer": 2,
+    "explanation": "Phase 0: uptake OATP.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO256",
+    "q": "Phase I detox is?",
+    "options": [
+      "Filtration",
+      "Conjugation",
+      "Excretion",
+      "Oxidation via CYP450"
+    ],
+    "answer": 3,
+    "explanation": "Phase I: oxidation/reduction/hydrolysis via CYP450.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO257",
+    "q": "CYP3A4 does?",
+    "options": [
+      "~50% drugs",
+      "10% drugs",
+      "0% drugs",
+      "100% drugs"
+    ],
+    "answer": 0,
+    "explanation": "CYP3A4 ~50% drugs, CYP450 >50 enzymes.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO258",
+    "q": "Phase II detox is?",
+    "options": [
+      "Hydrolysis",
+      "Conjugation: glucuronidation, sulfation, glutathione, acetylation, methylation",
+      "Oxidation",
+      "Filtration"
+    ],
+    "answer": 1,
+    "explanation": "Phase II conjugation makes water-soluble.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO259",
+    "q": "Phase III detox is?",
+    "options": [
+      "Uptake",
+      "Conjugation",
+      "Transport out via P-gp, MRP2",
+      "Oxidation"
+    ],
+    "answer": 2,
+    "explanation": "Phase III: efflux P-gp, MRP2.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO260",
+    "q": "Enzyme inducer (rifampicin) does?",
+    "options": [
+      "Block bile",
+      "No change",
+      "Lower levels of co-administered drugs",
+      "Higher levels"
+    ],
+    "answer": 2,
+    "explanation": "Inducer -> more CYP450 -> lower co-drug levels.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO261",
+    "q": "Enzyme inhibitor does?",
+    "options": [
+      "Block bile",
+      "No change",
+      "Lower levels",
+      "Higher levels of co-administered drugs"
+    ],
+    "answer": 3,
+    "explanation": "Inhibitor -> less CYP450 -> higher co-drug levels.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO262",
+    "q": "First-pass effect is?",
+    "options": [
+      "Drug excreted in urine",
+      "Drug stored in fat",
+      "Drug metabolised in liver before systemic circulation",
+      "Drug absorbed in stomach"
+    ],
+    "answer": 2,
+    "explanation": "First-pass: portal blood -> liver before systemic.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO263",
+    "q": "Paracetamol toxic metabolite is?",
+    "options": [
+      "Urobilinogen",
+      "Glutamine",
+      "Acetaldehyde",
+      "NAPQI"
+    ],
+    "answer": 3,
+    "explanation": "Paracetamol -> NAPQI toxic, normally detoxified by glutathione.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO264",
+    "q": "NAC helps paracetamol overdose by?",
+    "options": [
+      "Replenishes glutathione",
+      "Blocks CYP450",
+      "Decreases acid",
+      "Increases bile"
+    ],
+    "answer": 0,
+    "explanation": "NAC replenishes glutathione to detoxify NAPQI.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO265",
+    "q": "Alcohol metabolism produces?",
+    "options": [
+      "Urea",
+      "Acetaldehyde (toxic)",
+      "NAPQI",
+      "Bilirubin"
+    ],
+    "answer": 1,
+    "explanation": "Alcohol -> acetaldehyde toxic.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO266",
+    "q": "Liver stores?",
+    "options": [
+      "Only fat",
+      "Glycogen, Vit A/D/B12/K, iron, copper",
+      "Only protein",
+      "Only glucose"
+    ],
+    "answer": 1,
+    "explanation": "Liver stores glycogen, Vit A/D/B12/K, iron, copper.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO267",
+    "q": "Kupffer defence is?",
+    "options": [
+      "Phagocytosis of gut bacteria + endotoxin",
+      "Store Vit A",
+      "Make bile",
+      "Make albumin"
+    ],
+    "answer": 0,
+    "explanation": "Kupffer filter portal blood, phagocytosis.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO268",
+    "q": "Liver heat / regeneration?",
+    "options": [
+      "No regeneration",
+      "High heat production, can regrow after partial hepatectomy",
+      "No heat",
+      "Only children"
+    ],
+    "answer": 1,
+    "explanation": "Liver produces heat, high regenerative capacity.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO269",
+    "q": "LFT ALT/AST indicate?",
+    "options": [
+      "Kidney injury",
+      "Hepatocellular injury",
+      "Bile obstruction only",
+      "Heart only"
+    ],
+    "answer": 1,
+    "explanation": "ALT/AST hepatocellular injury.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO270",
+    "q": "LFT ALP + GGT indicate?",
+    "options": [
+      "Anaemia",
+      "Hepatocellular injury",
+      "Cholestasis / bile duct obstruction",
+      "Infection"
+    ],
+    "answer": 2,
+    "explanation": "ALP/GGT raised in cholestasis.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO271",
+    "q": "Most sensitive early marker synthetic function in acute failure?",
+    "options": [
+      "Albumin",
+      "ALT",
+      "ALP",
+      "PT/INR"
+    ],
+    "answer": 3,
+    "explanation": "PT/INR early synthetic marker, Factor VII short half-life.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO272",
+    "q": "Hepatic encephalopathy due to?",
+    "options": [
+      "Low calcium",
+      "High bilirubin",
+      "Ammonia accumulation",
+      "Low glucose only"
+    ],
+    "answer": 2,
+    "explanation": "Encephalopathy: ammonia -> astrocyte swelling, confusion, asterixis, coma.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO273",
+    "q": "Asterixis is?",
+    "options": [
+      "Jaundice",
+      "Flapping tremor of hands",
+      "Fever",
+      "Rash"
+    ],
+    "answer": 1,
+    "explanation": "Asterixis flapping tremor in encephalopathy.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO274",
+    "q": "Ascites + oedema in cirrhosis due to?",
+    "options": [
+      "High albumin",
+      "High glucose",
+      "Low bilirubin",
+      "Low albumin (oncotic) + portal hypertension + Na/water retention"
+    ],
+    "answer": 3,
+    "explanation": "Ascites: low oncotic + raised portal pressure + Na/water retention.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO275",
+    "q": "Spider naevi / palmar erythema / gynaecomastia due to?",
+    "options": [
+      "Low oestrogen",
+      "High testosterone",
+      "Excess oestrogen (failed inactivation)",
+      "Low cortisol"
+    ],
+    "answer": 2,
+    "explanation": "Liver failure -> excess oestrogen -> spider naevi, palmar erythema, gynaecomastia.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO276",
+    "q": "Pruritus + pale stools in cholestasis due to?",
+    "options": [
+      "High albumin",
+      "Bile acids retained + no bilirubin to gut",
+      "Low bilirubin",
+      "High glucose"
+    ],
+    "answer": 1,
+    "explanation": "Pruritus bile acids retained, pale stools no bilirubin to gut.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO277",
+    "q": "Hepatorenal syndrome is?",
+    "options": [
+      "Heart failure",
+      "Bile obstruction",
+      "Liver infection",
+      "Splanchnic vasodilation -> low kidney flow -> kidney failure"
+    ],
+    "answer": 3,
+    "explanation": "Hepatorenal: splanchnic vasodilation reduces kidney blood flow.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO278",
+    "q": "Lactulose goal in encephalopathy?",
+    "options": [
+      "Hard stools",
+      "No stools",
+      "2-3 soft stools/day",
+      "10 stools"
+    ],
+    "answer": 2,
+    "explanation": "Lactulose goal 2-3 soft stools/day, reduces ammonia absorption.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO279",
+    "q": "Cirrhosis is?",
+    "options": [
+      "Fat only",
+      "Bile only",
+      "Advanced fibrosis + nodular regeneration + distorted architecture",
+      "Inflammation only"
+    ],
+    "answer": 2,
+    "explanation": "Cirrhosis advanced fibrosis, nodular regeneration.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO280",
+    "q": "Liver pain is from?",
+    "options": [
+      "Bile ducts",
+      "Glisson's capsule stretching (liver has few pain receptors)",
+      "Hepatocytes",
+      "Portal vein"
+    ],
+    "answer": 1,
+    "explanation": "Liver few pain receptors, capsule richly supplied, swelling -> dull ache RUQ.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO281",
+    "q": "Alcohol blocks gluconeogenesis -> ?",
+    "options": [
+      "Hyperglycaemia",
+      "Jaundice",
+      "Ascites",
+      "Hypoglycaemia"
+    ],
+    "answer": 3,
+    "explanation": "Alcohol blocks gluconeogenesis -> hypoglycaemia, especially fasting/poor intake.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO282",
+    "q": "Metformin works partly by?",
+    "options": [
+      "Reducing hepatic glucose output",
+      "Blocking bile",
+      "Increasing insulin",
+      "Increasing glucagon"
+    ],
+    "answer": 0,
+    "explanation": "Metformin reduces hepatic glucose output.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO283",
+    "q": "Diabetes liver problem?",
+    "options": [
+      "Inappropriate hepatic glucose output",
+      "No glucose output",
+      "No liver role",
+      "Low glucose"
+    ],
+    "answer": 0,
+    "explanation": "Diabetes: liver continues glucose output despite high glucose.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO284",
+    "q": "Branched-chain aa (Leu, Ile, Val) handled mainly by?",
+    "options": [
+      "Liver",
+      "Kidney",
+      "Muscle, not liver",
+      "Spleen"
+    ],
+    "answer": 2,
+    "explanation": "BCAA mostly muscle, liver handles most other aa.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO285",
+    "q": "Acute-phase proteins made by liver?",
+    "options": [
+      "Myoglobin",
+      "CRP, etc. in inflammation",
+      "Haemoglobin",
+      "Collagen only"
+    ],
+    "answer": 1,
+    "explanation": "Liver makes acute-phase proteins, complement.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO286",
+    "q": "Complement made by liver?",
+    "options": [
+      "Only spleen",
+      "Yes, most complement proteins",
+      "Only kidney",
+      "No"
+    ],
+    "answer": 1,
+    "explanation": "Liver makes most complement proteins.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO287",
+    "q": "Thrombopoietin made by liver?",
+    "options": [
+      "Only spleen",
+      "Only kidney",
+      "Yes, stimulates platelet production",
+      "No"
+    ],
+    "answer": 2,
+    "explanation": "Liver makes thrombopoietin -> platelets.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO288",
+    "q": "Fetal blood cell formation in liver?",
+    "options": [
+      "Only spleen",
+      "Only bone marrow",
+      "No",
+      "Yes, haematopoiesis in fetus"
+    ],
+    "answer": 3,
+    "explanation": "Liver fetal blood cell formation.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO289",
+    "q": "Neonatal jaundice physiological due to?",
+    "options": [
+      "Liver failure",
+      "Bile obstruction",
+      "Haemolysis only",
+      "Immature conjugation + high haem turnover"
+    ],
+    "answer": 3,
+    "explanation": "Physiological neonatal: immature UDP-glucuronyltransferase.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO290",
+    "q": "Dark urine + pale stool + ALP/GGT high = ?",
+    "options": [
+      "Pre-hepatic",
+      "Obstructive jaundice",
+      "Neonatal",
+      "Hepatic only"
+    ],
+    "answer": 1,
+    "explanation": "Obstructive: conjugated bilirubin in urine dark, no stercobilin pale stool, ALP/GGT high.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "PIO291",
+    "q": "Black tarry stools (melaena) in cirrhosis = ?",
+    "options": [
+      "Bile",
+      "Infection",
+      "Lower bleed",
+      "Upper GI bleed (varices)"
+    ],
+    "answer": 3,
+    "explanation": "Melaena: upper GI bleed, varices, protein load -> encephalopathy.",
+    "topic": "Liver",
+    "source": "Lecturer Notes - PIO 202",
+    "difficulty": "Medium"
+  }
+]
